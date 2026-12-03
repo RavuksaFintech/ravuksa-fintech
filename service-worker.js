@@ -4,10 +4,10 @@ const CACHE_NAME = "ravuksa-fintech-v2";
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(CACHE_NAME).then(function (cache) {
-      return cache.addAll([
-        "/ravuksa-fintech/",
-        "/ravuksa-fintech/manifest.json"
-      ]);
+  return cache.addAll([
+  "/",
+  "/manifest.json"
+]);
     })
   );
 
