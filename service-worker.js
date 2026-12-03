@@ -47,7 +47,7 @@ self.addEventListener("fetch", function (event) {
   if (request.mode === "navigate") {
     event.respondWith(
       fetch(request).catch(function () {
-        return caches.match("/ravuksa-fintech/");
+    return caches.match("/");
       })
     );
   }
