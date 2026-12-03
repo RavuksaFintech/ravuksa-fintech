@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "ravuksa-fintech-v1";
+const CACHE_NAME = "ravuksa-fintech-v2";
 
 self.addEventListener("install", function (event) {
   event.waitUntil(
