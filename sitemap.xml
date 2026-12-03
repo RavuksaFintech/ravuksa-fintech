@@ -1,64 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- Homepage -->
   <url>
     <loc>https://ravuksafintech.in/</loc>
-    <lastmod>2026-11-13</lastmod>
     <priority>1.0</priority>
   </url>
 
+  <!-- Articles Main Page -->
   <url>
     <loc>https://ravuksafintech.in/articles/</loc>
-    <lastmod>2026-11-13</lastmod>
     <priority>0.9</priority>
   </url>
 
+  <!-- Article 1 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/share-market-basics.html</loc>
   </url>
 
+  <!-- Article 2 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/what-is-sip.html</loc>
   </url>
 
+  <!-- Article 3 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/demat-vs-trading.html</loc>
   </url>
 
+  <!-- Article 4 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/mutual-funds-basics.html</loc>
   </url>
 
+  <!-- Article 5 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/nifty-sensex-guide.html</loc>
   </url>
 
+  <!-- Article 6 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/power-of-compounding.html</loc>
   </url>
 
+  <!-- Article 7 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/inflation-basics.html</loc>
   </url>
 
+  <!-- Article 8 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/emergency-fund-basics.html</loc>
   </url>
 
+  <!-- Article 9 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/personal-budgeting-basics.html</loc>
   </url>
 
+  <!-- Article 10 -->
   <url>
     <loc>https://ravuksafintech.in/articles/posts/credit-score-basics.html</loc>
   </url>
 
+  <!-- Article 11 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/bull-bear-market-guide.html</loc>
+  </url>
+
+  <!-- Article 12 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/financial-planning-basics.html</loc>
+  </url>
+
+  <!-- Article 13 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/fundamental-analysis-guide.html</loc>
+  </url>
+
+  <!-- Article 14 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/ipo-guide.html</loc>
+  </url>
+
+  <!-- Article 15 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/market-capitalization-guide.html</loc>
+  </url>
+
+  <!-- Article 16 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/stock-valuation-guide.html</loc>
+  </url>
+
+  <!-- Article 17 -->
+  <url>
+    <loc>https://ravuksafintech.in/articles/posts/technical-analysis-guide.html</loc>
+  </url>
+
+  <!-- Financial Tools -->
   <url>
     <loc>https://ravuksafintech.in/features/financial-tools-hub.html</loc>
   </url>
 
+  <!-- Financial Calculators -->
   <url>
-    <loc>https://ravuksafintech.in/features/financial-calculator.html</loc>
+    <loc>https://ravuksafintech.in/features/financial-calculators.html</loc>
   </url>
 
 </urlset>
