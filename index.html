@@ -1700,7 +1700,7 @@ loadHomeMarketSnapshot();
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function () {
     navigator.serviceWorker
-      .register("/ravuksa-fintech/service-worker.js")
+    .register("/service-worker.js")
       .then(function () {
         console.log("RAVUKSA FINTECH Service Worker registered.");
       })
