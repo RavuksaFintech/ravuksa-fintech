@@ -469,3 +469,456 @@ iframe {
   }
 }
 
+
+
+/* ==========================================================
+   RAVUKSA FINTECH — HOMEPAGE VISUAL UPGRADE
+   Safe CSS-only layer: preserves all existing HTML, links,
+   widgets, calculators, authentication and JavaScript.
+   ========================================================== */
+
+:root {
+  --rf-navy: #0b1f3a;
+  --rf-teal: #087f8c;
+  --rf-teal-dark: #066b75;
+  --rf-blue: #1769aa;
+  --rf-ink: #17263b;
+  --rf-muted: #64748b;
+  --rf-line: #dce6ef;
+  --rf-soft: #f3f8fc;
+  --rf-white: #ffffff;
+  --rf-elevation: 0 18px 48px rgba(11, 31, 58, .10);
+}
+
+/* Global refinement */
+html { scroll-behavior: smooth; }
+body {
+  color: var(--rf-ink) !important;
+  background:
+    radial-gradient(circle at 8% 15%, rgba(8,127,140,.075), transparent 26rem),
+    radial-gradient(circle at 92% 35%, rgba(37,99,235,.055), transparent 28rem),
+    #f5f8fc !important;
+  overflow-x: hidden;
+}
+img { max-width: 100%; }
+a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #42a5f5; outline-offset: 3px; }
+
+/* Main navigation */
+.rf-main-navigation {
+  padding: 12px clamp(14px, 3vw, 34px) !important;
+  background: rgba(255,255,255,.97) !important;
+  border-bottom: 1px solid var(--rf-line) !important;
+  box-shadow: 0 5px 22px rgba(11,31,58,.055) !important;
+}
+.rf-main-navigation .nav {
+  max-width: 1320px !important;
+  gap: 14px !important;
+}
+.rf-main-navigation .logo img {
+  width: auto !important;
+  max-height: 54px !important;
+  object-fit: contain;
+  border-radius: 9px;
+}
+.rf-main-navigation .links {
+  gap: 5px 12px !important;
+}
+.rf-main-navigation .links a {
+  color: #23364d !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  padding: 8px 5px !important;
+  border-radius: 8px;
+}
+.rf-main-navigation .links a:hover {
+  color: var(--rf-teal) !important;
+  background: #eaf7f7;
+}
+.rf-main-navigation .search-box input {
+  min-height: 42px;
+  border: 1px solid #d7e2ec !important;
+  background: #f8fafc !important;
+}
+.rf-main-navigation .search-box button {
+  min-width: 42px;
+  min-height: 42px;
+  background: var(--rf-teal) !important;
+  color: #fff !important;
+  border: 0 !important;
+}
+.rf-main-navigation .menu-btn {
+  border: 1px solid #dbe5ee !important;
+  box-shadow: 0 4px 14px rgba(11,31,58,.06);
+}
+
+/* Market ticker and shortcut rails */
+#ravuksa-market-ticker {
+  min-height: 58px;
+  padding: 8px clamp(12px, 3vw, 32px) !important;
+  background: #fff !important;
+  border-bottom: 1px solid var(--rf-line) !important;
+}
+.rf-market-strip {
+  padding: 11px 16px !important;
+  background: linear-gradient(90deg, #0b1f3a, #123b59) !important;
+  letter-spacing: .035em !important;
+}
+.rf-market-strip .rf-strip-inner {
+  justify-content: center;
+  gap: clamp(18px, 4vw, 58px);
+}
+.rf-market-strip a {
+  font-size: 12px;
+  text-decoration: none;
+}
+.rf-market-strip b { color: #4dd6c5 !important; }
+.rf-explore-rail {
+  max-width: 1320px !important;
+  margin: 16px auto 8px !important;
+  padding: 0 clamp(14px, 3vw, 32px) !important;
+}
+.rf-explore-row { gap: 10px !important; }
+.rf-explore-row a {
+  padding: 9px 17px !important;
+  border: 1px solid #dce7ef !important;
+  box-shadow: 0 4px 13px rgba(11,31,58,.045) !important;
+  color: var(--rf-navy) !important;
+  text-decoration: none !important;
+}
+.rf-explore-row a:hover {
+  background: #e9f8f7 !important;
+  border-color: #a8dcd8 !important;
+}
+
+/* Hero — clean corporate, confident typography */
+header.hero.ravuksa-hero-upgraded {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 470px;
+  padding: clamp(52px, 7vw, 92px) 0 !important;
+  border-radius: 0 0 34px 34px;
+  background:
+    radial-gradient(ellipse at 85% 18%, rgba(8,127,140,.13), transparent 34%),
+    radial-gradient(ellipse at 78% 85%, rgba(37,99,235,.09), transparent 35%),
+    linear-gradient(135deg, #f8fbff 0%, #edf6fa 55%, #f7faff 100%) !important;
+  border-bottom: 1px solid #e1ebf3;
+}
+header.hero.ravuksa-hero-upgraded::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 520px;
+  height: 520px;
+  right: -150px;
+  top: -170px;
+  border: 1px solid rgba(8,127,140,.12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 38px rgba(8,127,140,.025), 0 0 0 82px rgba(8,127,140,.02);
+}
+header.hero .ravuksa-hero-layout {
+  width: min(1240px, calc(100% - 44px)) !important;
+  max-width: 1240px !important;
+  margin: 0 auto !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.15fr) minmax(250px, .85fr);
+  align-items: center !important;
+  gap: clamp(28px, 5vw, 72px) !important;
+}
+header.hero .ravuksa-hero-content { max-width: 690px; }
+header.hero .badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 17px !important;
+  margin-bottom: 20px;
+  color: #08737d !important;
+  background: #e2f6f3 !important;
+  border: 1px solid #bce7df !important;
+  border-radius: 999px !important;
+  font-size: 11px;
+  font-weight: 850 !important;
+  letter-spacing: .09em;
+}
+header.hero h1 {
+  margin: 0 0 20px !important;
+  color: var(--rf-navy) !important;
+  font-size: clamp(36px, 5vw, 62px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -.045em !important;
+  font-weight: 850 !important;
+}
+header.hero h1 span { color: var(--rf-teal) !important; }
+header.hero p {
+  max-width: 650px;
+  margin: 0 0 24px !important;
+  color: #53677d !important;
+  font-size: clamp(15px, 1.35vw, 17px) !important;
+  line-height: 1.85 !important;
+}
+.ravuksa-explore-premium {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 13px;
+  max-width: 100%;
+  margin: 0 0 18px;
+  padding: 13px 18px !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  border-radius: 15px !important;
+  background: linear-gradient(115deg, #0b334e, #087f8c 58%, #1769aa) !important;
+  box-shadow: 0 10px 24px rgba(8,127,140,.20) !important;
+}
+.ravuksa-explore-premium strong { font-size: 15px; }
+.ravuksa-explore-premium small { display: block; color: rgba(255,255,255,.84); }
+#ravuksaInstallButton {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 22px 8px;
+  padding: 10px 16px;
+  color: #fff !important;
+  background: var(--rf-navy) !important;
+     border: 0;
+  border-radius: 10px;
+  box-shadow: 0 7px 18px rgba(11,31,58,.16);
+}
+header.hero .btns { gap: 14px !important; flex-wrap: wrap; }
+header.hero .btn.primary {
+  min-height: 48px;
+  padding: 13px 23px !important;
+  background: var(--rf-teal) !important;
+  border-radius: 11px !important;
+  box-shadow: 0 8px 20px rgba(8,127,140,.18) !important;
+}
+.hero-tagline {
+  padding: 11px 16px;
+  border: 1px solid #dce9ef;
+  border-radius: 12px;
+  background: rgba(255,255,255,.82);
+  box-shadow: 0 5px 18px rgba(11,31,58,.045);
+}
+.hero-tagline span { display: block; color: var(--rf-teal); font-weight: 800; }
+.hero-tagline strong { display: block; margin-top: 3px; color: #64748b; font-size: 11px; }
+
+/* Decorative information panel in desktop hero; purely visual, no market claims */
+@media (min-width: 761px) {
+  header.hero.ravuksa-hero-upgraded .ravuksa-hero-layout::after {
+    content: "RAVUKSA FINANCIAL LEARNING\\A\\A 01   Understand the markets\\A\\A 02   Learn financial concepts\\A\\A 03   Explore tools safely\\A\\A Knowledge Before Investment";
+    white-space: pre;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 34px;
+    box-sizing: border-box;
+    color: #eaf7ff;
+    font-size: clamp(15px, 1.5vw, 19px);
+    font-weight: 750;
+    line-height: 2.1;
+    letter-spacing: .025em;
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 26px;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(77,214,197,.28), transparent 34%),
+      linear-gradient(145deg, #0b1f3a, #124b66 65%, #087f8c);
+    box-shadow: 0 25px 55px rgba(11,31,58,.18);
+  }
+}
+
+/* Platform highlight card */
+#rf-platform-highlights {
+  padding: 42px 16px !important;
+  background: linear-gradient(180deg, #f7faff, #edf5fa) !important;
+}
+#rf-platform-highlights .rf-platform-container {
+  width: min(100%, 920px);
+  margin: 0 auto;
+}
+#rf-platform-highlights .rf-feature-card {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: clamp(25px, 4vw, 42px) !important;
+  text-align: center;
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,.15) !important;
+  border-radius: 23px !important;
+  background: linear-gradient(145deg, #0b1f3a, #123d59 68%, #087f8c) !important;
+  box-shadow: 0 18px 42px rgba(11,31,58,.18) !important;
+}
+#rf-platform-highlights .rf-feature-card h2 {
+  color: #fff !important;
+  font-size: clamp(20px, 3vw, 27px) !important;
+  margin: 10px 0 8px !important;
+}
+#rf-platform-highlights .rf-counter {
+  color: #36d5e8 !important;
+  font-size: clamp(42px, 6vw, 58px) !important;
+  font-weight: 850;
+  line-height: 1.2;
+}
+#rf-platform-highlights .rf-feature-card p { color: #d8e8f4 !important; }
+#rf-platform-highlights .rf-platform-status {
+  width: fit-content;
+  margin: 18px auto 12px;
+  padding: 9px 16px;
+  border: 1px solid #e4b8b8;
+  border-radius: 999px;
+  background: #fff;
+  color: #a83d3d;
+  font-size: 12px;
+  font-weight: 800;
+}
+#rf-platform-highlights .rf-copy-link {
+  display: block;
+  margin: 12px auto 0;
+  padding: 12px 22px;
+  color: #fff !important;
+  background: linear-gradient(100deg, #08a9c5, #1675d1) !important;
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(22,117,209,.2);
+}
+
+/* All homepage sections and content cards */
+section { padding: clamp(38px, 5vw, 68px) 0 !important; }
+section .wrap {
+  width: min(1240px, calc(100% - 40px)) !important;
+  max-width: 1240px !important;
+  margin-inline: auto !important;
+}
+section h2, section .section-title {
+  color: var(--rf-navy) !important;
+  font-weight: 850 !important;
+}
+section .sub {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  color: #617286 !important;
+  text-align: center;
+}
+.card, .quick-access-card, .learning-category-card,
+.feature-card, .tool-card, .resource-card {
+  border: 1px solid #e0e8f0 !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+  box-shadow: 0 8px 25px rgba(11,31,58,.055) !important;
+}
+.card:hover, a.card:hover, .quick-access-card:hover,
+.learning-category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(11,31,58,.10) !important;
+}
+.btn, button.btn { border-radius: 11px !important; }
+
+/* Footer */
+footer {
+  background: linear-gradient(145deg, #081a30, #0b3150) !important;
+  color: #e8f2ff !important;
+}
+footer a { color: #8de2d8 !important; }
+
+/* Tablet and mobile */
+@media (max-width: 760px) {
+  .rf-main-navigation { padding: 12px 16px !important; }
+  .rf-main-navigation .nav {
+    display: grid !important;
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: 12px !important;
+  }
+  .rf-main-navigation .logo img { max-height: 58px !important; }
+  .rf-main-navigation .menu-btn {
+    min-width: 50px !important;
+    min-height: 50px !important;
+    font-size: 25px !important;
+  }
+  .rf-main-navigation .search-box {
+    width: 100% !important;
+    grid-column: 1 / -1;
+  }
+  .rf-main-navigation .search-box input { min-height: 48px; font-size: 15px; }
+  .rf-main-navigation .search-box button { min-width: 48px; min-height: 48px; }
+  .rf-main-navigation .mobile-menu {
+    padding: 14px 16px 20px !important;
+    max-height: 72vh !important;
+  }
+  .rf-main-navigation .mobile-menu a {
+    padding: 14px 15px !important;
+    margin: 4px 0 !important;
+    font-size: 15px !important;
+    border-radius: 11px !important;
+  }
+  #ravuksa-market-ticker {
+    min-height: 62px;
+    padding: 8px 12px !important;
+  }
+  .rf-market-strip .rf-strip-inner {
+    justify-content: flex-start !important;
+    min-width: max-content;
+    animation: none !important;
+    gap: 24px !important;
+  }
+  .rf-market-strip { overflow-x: auto; }
+  .rf-explore-rail { margin-top: 12px !important; }
+  .rf-explore-row {
+    overflow-x: auto;
+    padding: 5px 0 10px !important;
+    scrollbar-width: thin;
+  }
+  .rf-explore-row a { padding: 10px 16px !important; }
+  header.hero.ravuksa-hero-upgraded {
+    min-height: 0;
+    padding: 36px 0 42px !important;
+    border-radius: 0 0 24px 24px;
+  }
+  header.hero .ravuksa-hero-layout {
+    display: block !important;
+    width: calc(100% - 32px) !important;
+  }
+  header.hero .ravuksa-hero-content { max-width: 100%; }
+  header.hero .badge {
+    font-size: 10px;
+    padding: 9px 12px !important;
+    letter-spacing: .055em;
+  }
+  header.hero h1 {
+    font-size: clamp(34px, 9vw, 44px) !important;
+    line-height: 1.1 !important;
+    margin-bottom: 16px !important;
+  }
+  header.hero p { font-size: 15px !important; line-height: 1.75 !important; }
+  .ravuksa-explore-premium {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    padding: 14px 16px !important;
+  }
+  #ravuksaInstallButton {
+    margin: 0 0 18px;
+    min-height: 46px;
+  }
+  header.hero .btns { align-items: stretch !important; }
+  header.hero .btns > * { max-width: 100%; }
+  .hero-tagline { flex: 1 1 190px; }
+  #rf-platform-highlights { padding: 30px 14px !important; }
+  #rf-platform-highlights .rf-feature-card { border-radius: 19px !important; }
+  section { padding: 36px 0 !important; }
+  section .wrap { width: calc(100% - 30px) !important; }
+}
+@media (max-width: 390px) {
+  header.hero h1 { font-size: 32px !important; }
+  .rf-explore-label { min-width: 66px; }
+  .rf-explore-row a { font-size: 12px !important; }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+     }
+     
