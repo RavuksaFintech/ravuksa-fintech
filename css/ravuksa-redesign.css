@@ -680,7 +680,7 @@ header.hero p {
   padding: 10px 16px;
   color: #fff !important;
   background: var(--rf-navy) !important;
-     border: 0;
+  border: 0;
   border-radius: 10px;
   box-shadow: 0 7px 18px rgba(11,31,58,.16);
 }
@@ -920,5 +920,91 @@ footer a { color: #8de2d8 !important; }
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
   }
-     }
-     
+}
+
+
+
+/* ==========================================================
+   RAVUKSA FINTECH — RESPONSIVE HERO HOTFIX
+   Corrects narrow-screen two-column overflow seen in mobile
+   screenshots. Keeps all original content and functionality.
+   ========================================================== */
+
+/* Remove the decorative pseudo-panel: it was squeezing and
+   clipping the real hero text on narrow screens. */
+header.hero.ravuksa-hero-upgraded .ravuksa-hero-layout::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Keep hero content in a single column on phones and tablets. */
+@media (max-width: 900px) {
+  header.hero.ravuksa-hero-upgraded {
+    min-height: 0 !important;
+    padding: 30px 0 38px !important;
+  }
+  header.hero.ravuksa-hero-upgraded .ravuksa-hero-layout {
+    display: block !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: min(100% - 32px, 680px) !important;
+    max-width: 680px !important;
+    margin-inline: auto !important;
+  }
+  header.hero.ravuksa-hero-upgraded .ravuksa-hero-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+  header.hero.ravuksa-hero-upgraded h1,
+  header.hero.ravuksa-hero-upgraded p {
+    max-width: 100% !important;
+    overflow-wrap: anywhere;
+  }
+  header.hero.ravuksa-hero-upgraded .ravuksa-explore-premium {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* Slightly more compact and balanced phone layout. */
+@media (max-width: 600px) {
+  header.hero.ravuksa-hero-upgraded {
+    padding: 26px 0 32px !important;
+    border-radius: 0 0 20px 20px !important;
+  }
+  header.hero.ravuksa-hero-upgraded .ravuksa-hero-layout {
+    width: calc(100% - 30px) !important;
+  }
+  header.hero.ravuksa-hero-upgraded .badge {
+    max-width: 100%;
+    box-sizing: border-box;
+    line-height: 1.5;
+    white-space: normal;
+  }
+  header.hero.ravuksa-hero-upgraded h1 {
+    font-size: clamp(32px, 9vw, 42px) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -.035em !important;
+  }
+  header.hero.ravuksa-hero-upgraded p {
+    font-size: 14px !important;
+    line-height: 1.75 !important;
+  }
+  header.hero.ravuksa-hero-upgraded .btns {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  header.hero.ravuksa-hero-upgraded .btns .btn.primary,
+  header.hero.ravuksa-hero-upgraded .hero-tagline {
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+  header.hero.ravuksa-hero-upgraded #ravuksaInstallButton {
+    margin-left: 0 !important;
+  }
+}
+
+/* Prevent accidental horizontal page overflow from ticker rails. */
+html, body { max-width: 100%; overflow-x: clip !important; }
+                      
