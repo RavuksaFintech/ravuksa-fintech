@@ -108,4 +108,9 @@
     <loc>https://ravuksafintech.in/features/financial-calculators.html</loc>
   </url>
 
+  <url>
+  <loc>https://ravuksafintech.in/articles/posts/etf-guide.html</loc>
+  <priority>0.80</priority>
+</url>
+  
 </urlset>
